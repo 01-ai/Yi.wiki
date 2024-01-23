@@ -1,5 +1,5 @@
-# Doc repo
+# Doc Repo
 
 
 
-# Yi writing style guide
+# Yi Writing Style Guide
