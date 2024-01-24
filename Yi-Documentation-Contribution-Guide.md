@@ -30,7 +30,7 @@
   - `README.md`
   - `requirements.txt`
   - `single_inference.py`
-- `assets/img` // Images used in documentation and web UI
+- `assets/img` // Images used in README and web UI
   - `Yi_logo_icon_dark.svg`
   - `Yi_logo_icon_light.svg`
   - `benchmark_base.png`
