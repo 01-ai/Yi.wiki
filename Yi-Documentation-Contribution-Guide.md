@@ -9,12 +9,6 @@ Yi Repository Structure
 ├── assets // images used in readme
 │
 ├── docs // Documentation files
-│   ├── README_llama.cpp.md
-│   ├── benchmarks.md
-│   ├── deployment.md
-│   ├── learning_hub.md
-│   ├── yi_llama.cpp.md
-│   └── yi_relation_llama.md
 │
 ├── HUGGINGFACE_README.md
 │
