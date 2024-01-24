@@ -1,4 +1,104 @@
 # Doc Repo
+## Yi Repository Structure
+- `.github` // GitHub related configurations and workflows
+  - `ISSUE_TEMPLATE` // Issue templates for bug report, feature request, etc.
+    - `1_bug-report.yml`
+    - `2_feature-request.yml`
+    - `3_documentation.yml`
+    - `config.yml`
+  - `workflows` // CI/CD workflows
+    - `basic_check.yml`
+    - `build_docker_image.yml`
+    - `sync_files.yml`
+- `VL` // Vision and Language tasks related code
+  - `images` // Sample images for tests and examples
+    - `cats.jpg`
+  - `llava` // LLaMA: Large Language Model
+    - `model` // Model implementations and utilities
+      - `clip_encoder` // CLIP encoder components
+        - `builder.py`
+        - `clip_encoder.py`
+      - `multimodal_projector` // Multimodal projection components
+        - `builder.py`
+      - `__init__.py`
+      - `constants.py`
+      - `llava_arch.py`
+      - `llava_llama.py`
+    - `__init__.py`
+    - `conversation.py`
+    - `mm_utils.py`
+  - `README.md`
+  - `requirements.txt`
+  - `single_inference.py`
+- `assets/img` // Images used in documentation and web UI
+  - `Yi_logo_icon_dark.svg`
+  - `Yi_logo_icon_light.svg`
+  - `benchmark_base.png`
+  - `benchmark_chat.png`
+  - `quick_start_path.png`
+  - `yi_34b_chat_web_demo.gif`
+  - `yi_llama_cpp1.png`
+  - `yi_llama_cpp2.png`
+- `demo` // Demonstration scripts and web demo application
+  - `README.md`
+  - `text_generation.py`
+  - `text_generation_tp.py`
+  - `web_demo.py`
+- `docs` // Documentation files
+  - `README_llama.cpp.md`
+  - `benchmarks.md`
+  - `deployment.md`
+  - `learning_hub.md`
+  - `yi_llama.cpp.md`
+  - `yi_relation_llama.md`
+- `finetune` // Fine-tuning scripts and utilities for Yi models
+  - `scripts` // Shell scripts for running fine-tuning and evaluation
+    - `run_eval.sh`
+    - `run_sft_Yi_34b.sh`
+    - `run_sft_Yi_6b.sh`
+    - `run_sft_lora_Yi_6b.sh`
+  - `sft` // Supervised Fine-Tuning Python scripts
+    - `main.py`
+    - `prompt_eval.py`
+  - `utils` // Utilities for data loading, model manipulation, etc.
+    - `data` // Data utilities
+      - `data_utils.py`
+      - `raw_datasets.py`
+    - `model` // Model utilities
+      - `model_utils.py`
+    - `module` // Modules such as LoRA
+      - `lora.py`
+    - `ds_utils.py`
+    - `perf.py`
+    - `utils.py`
+  - `yi_example_dataset/data` // Example dataset for fine-tuning
+    - `eval.jsonl`
+    - `train.json`
+  - `README.md`
+  - `README_CN.md`
+  - `constant.py`
+- `quantization` // Model quantization scripts for optimization
+  - `awq` // Automatic Weight Quantization
+    - `README.md`
+    - `eval_quantized_model.py`
+    - `quant_autoawq.py`
+  - `gptq` // GPT-specific quantization
+    - `README.md`
+    - `eval_quantized_model.py`
+    - `quant_autogptq.py`
+- `root level files` // Various configuration files and licenses
+  - `.dockerignore`
+  - `.gitignore`
+  - `.pre-commit-config.yaml`
+  - `Dockerfile`
+  - `HUGGINGFACE_README.md`
+  - `LICENSE`
+  - `MODEL_LICENSE_AGREEMENT.txt`
+  - `README.md`
+  - `README_CN.md`
+  - `conda-lock.yml`
+  - `pyproject.toml`
+  - `requirements.txt`
 
 
 
