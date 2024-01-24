@@ -2,23 +2,17 @@
 ```
 Yi Repository Structure
 │
-├── README // readme platform headers
+├── README // Readme platform headers of Hugging Face, ModelScope, WiseModel
 │
-├── VL // images and readme
+├── VL // Readme and images of Yi vision language model
 │
-├── assets // images used in readme
+├── assets // Images used in readme of Yi large language model
 │
-├── docs // Documentation files
+├── docs // Documentation files of Yi large language model
 │
-├── HUGGINGFACE_README.md
+├── README.md // English readme
 │
-├── LICENSE
-│
-├── MODEL_LICENSE_AGREEMENT.txt
-│
-├── README.md
-│
-└── README_CN.md
+└── README_CN.md // Chinese readme
 ```
 
 
