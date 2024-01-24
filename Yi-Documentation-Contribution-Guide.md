@@ -5,9 +5,6 @@ Yi Repository Structure
 ├── README // readme platform headers
 │
 ├── VL // images and readme
-│   ├── images
-│   │   └── cats.jpg
-│   └── README.md
 │
 ├── assets // images used in readme
 │
