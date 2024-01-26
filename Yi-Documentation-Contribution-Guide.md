@@ -34,39 +34,3 @@ Yi Repository Structure
 For more information about full web addresses, see [How to get "raw" links from GitHub (getting the raw image link)](https://github.com/mrdbourke/pytorch-deep-learning/discussions/530).
 
 # Yi Writing Style Guide
-This guide references IBM Style Guide, Microsoft Style Guide, Google Developer Documentation Style, Apple Style Guide, Adobe Style, and so on for more exhaustive guidance.
-
-- **Basic Principles**
-   - Conciseness: Encourage the use of clear, straightforward language.
-   - Clarity: Ensure text is easily understandable and free from ambiguities.
-   - Consistency: Maintain uniformity in terms and formatting throughout the document.
-
-- **Language and Grammar**
-   - Voice: **Active voice** text is recommended to enhance readability.
-   - Sentence Structure: Use clear and concise sentence structures.
-   - Grammatical Accuracy: Ensure the text adheres to grammatical rules.
-
-- **Formatting and Typography**
-   - Headings and Subheadings
-     Headings and subheadings are used to structure and organize your content clearly. They help readers navigate the document and understand the hierarchy of information.
-   -  Paragraphs
-      - Length: Keep paragraphs concise. Aim for 3-5 sentences per paragraph. This helps in maintaining reader engagement and making the text more digestible.
-      - Structure: Start each paragraph with a clear topic sentence. Follow with supporting sentences and conclude with a final statement that summarizes or transitions to the next paragraph.
-   - Bullets and Lists
-      - For bullet points, use a consistent style of bullets throughout the document. For numbered lists, use sequential numbers and ensure the list aligns vertically.
-   - Charts and Images
-      - **Relevance**: Include charts and images that are directly relevant to the content. They should support and enhance the textual information, not replace it.
-      - **Quality**: Ensure all charts and images are of high resolution and clearly visible. Label each chart and image with a descriptive caption.
-
-- **Terminology and Vocabulary**
-   - Technical Terms: Define the correct usage of technical terms.
-   - Avoiding Jargon: Reduce or explain jargon for the understanding of non-expert readers.
-   - Abbreviations and Acronyms: Standardize the use of abbreviations.
-
-- **Tone and Style**
-   - Formal vs Informal: Choose formal style.
-   - Consistency in Tone: Maintain a consistent tone and style throughout the document.
-
-
-
-
