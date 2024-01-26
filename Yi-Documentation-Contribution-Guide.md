@@ -15,7 +15,7 @@ Yi Repository Structure
 └── README_CN.md // Chinese readme
 ```
 
-## Using full web addresses (absolute paths) in documents
+# Using full web addresses (absolute paths) in documents
 
 **Why this is important:**
 
