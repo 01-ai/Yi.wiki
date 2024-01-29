@@ -33,4 +33,11 @@ Yi Repository Structure
 
 For more information about full web addresses, see [How to get "raw" links from GitHub (getting the raw image link)](https://github.com/mrdbourke/pytorch-deep-learning/discussions/530).
 
+# Managing Emoji in Document Titles on the Hugging Face Website: Proposed Solutions
+ - Solution 1: Using Hugging Face's built-in Table of Contents (TOC) feature may not be very practical since most users might not be aware of its existence.
+
+ - Solution 2: Using Hugging Face website URLs may not be a viable option as it does not facilitate real-time synchronization with the readme document on GitHub.
+
+ - Solution 3: Removing emojis from the titles could potentially decrease the readability of the document.
+
 # Yi Writing Style Guide
