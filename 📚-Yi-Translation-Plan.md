@@ -24,5 +24,6 @@ For translation rules and information on how to participate, refer to the [Yi tr
 
 ## Contributor Certificates
 
-- [Su Yang.pdf](https://github.com/01-ai/Yi/files/14156907/Su.Yang.pdf)
+<img width="491" alt="image" src="https://github.com/01-ai/Yi/assets/156639183/b21c232a-e286-4945-8777-e1fbf80aeb61">
+
 - For more certificates of the contributors, please check [this link](https://01ai.feishu.cn/drive/folder/Lp7efhOJwl66vLdsVhVcrxaPnTf).
