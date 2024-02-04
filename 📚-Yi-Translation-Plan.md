@@ -6,7 +6,7 @@ For translation rules and information on how to participate, refer to the [Yi tr
 
 ## Contributor List
 
-- Prompt expert: [kevinhall1998](https://github.com/kevinhall1998)
+- Prompt expert: [@kevinhall1998](https://github.com/kevinhall1998)
 - Translators:
   - [@202030481266](https://github.com/202030481266)
   - [@GloriaLee01](https://github.com/GloriaLee01)
