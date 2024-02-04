@@ -1,3 +1,13 @@
 
+# Phase 1
+## Project information
+For translation rules and information on how to participate, refer to the [Yi translation plan](https://github.com/01-ai/Yi/discussions/314)."
 
-[Yi Translation Plan - Phase 1](https://github.com/01-ai/Yi/discussions/314) 
+## Contributor list
+- Prompt expert:[kevinhall1998](https://github.com/kevinhall1998)
+- Translators:[@202030481266](https://github.com/202030481266) [@GloriaLee01](https://github.com/GloriaLee01) [@markli404](https://github.com/markli404) [@petter529](https://github.com/petter529) [@soulteary](https://github.com/soulteary)
+- Reviewers:[@Anonymitaet](https://github.com/Anonymitaet) [@bltcn](https://github.com/bltcn) [@Cookize](https://github.com/Cookize) [@lljzhgxd](https://github.com/lljzhgxd) [@markli404](https://github.com/markli404)
+(The above rankings are not in any particular order and are listed in alphabetical order by username initials.)
+
+## Contributor Certificate
+![](Su Yang.pdf)
