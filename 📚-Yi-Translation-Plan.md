@@ -23,5 +23,7 @@ For translation rules and information on how to participate, refer to the [Yi tr
 (Note: The above rankings are not in any particular order and are listed in alphabetical order by username initials.)
 
 ## Contributor Certificates
-![Contributor Certificates](https://github.com/01-ai/Yi/assets/156639183/c55cddc4-ffdf-4cdf-a1c4-0e8f97534b14)
+
+![Contributor Certificates](https://github.com/01-ai/Yi/assets/156639183/94bd772a-1789-4fb1-8521-07569f6c31d7)
+
 For more certificates of the contributors, please check [this link](https://01ai.feishu.cn/drive/folder/Lp7efhOJwl66vLdsVhVcrxaPnTf).
