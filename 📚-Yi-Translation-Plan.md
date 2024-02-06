@@ -1,10 +1,10 @@
 # Phase 1
 
-## Project Information
+## Project information
 
 For translation rules and information on how to participate, refer to the [Yi translation plan](https://github.com/01-ai/Yi/discussions/314).
 
-## Contributor List
+## Contributor list
 
 - Prompt expert: [@kevinhall1998](https://github.com/kevinhall1998)
 - Translators:
@@ -22,7 +22,7 @@ For translation rules and information on how to participate, refer to the [Yi tr
 
 (Note: The above rankings are not in any particular order and are listed in alphabetical order by username initials.)
 
-## Contributor Certificates
+## Contributor certificates
 
 <img width="491" alt="image" src="https://github.com/01-ai/Yi/assets/156639183/b21c232a-e286-4945-8777-e1fbf80aeb61">
 
