@@ -87,61 +87,60 @@ In technical information, follow these general guidelines for personal pronouns:
 - Avoid third-person pronouns that are gender-specific.
 Example
   - You can now move your cursor in four directions. ✅
-  - We can now move his cursor in four directions.  ❌
-  - The user can now move his cursor in four directions.  ❌
+  - We can now move his cursor in four directions. ❌
+  - The user can now move his cursor in four directions. ❌
 #### Gender-neutral pronouns
 <p>Many terms and titles, such as customer engineer, programmer, teacher, or administrative assistant, do not apply exclusively to one gender. Therefore, to make your writing inclusive, avoid using gender-specific pronouns. Do not use <em>he, him, himself, or his</em> unless the person you refer to is male, and do not use <em>she, her, herself, or hers</em> unless the person you refer to is female.</p>
 
 For more information, see [Microsoft bias-free writing guidelines](https://docs.microsoft.com/en-us/style-guide/bias-free-communication) and [Google inclusive doc writing guide](https://developers.google.com/style/inclusive-documentation).
 ### Contractions
-- Use simple and common contractions to keep sentences from feeling out-of-touch, robotic, or overly formal.✅
+- Use simple and common contractions to keep sentences from feeling out-of-touch, robotic, or overly formal. ✅
 
 Example
 
-  - What's✅
-  - We'll✅
-  - You'll✅
-  - You're✅
-  - You've✅
-  - We're✅
-  - They're✅
-  - Doesn't✅
-  - Didn't✅
-  - Don’t✅
-  - Isn't✅
-  - Aren't✅
-  - Can't✅
+  - What's ✅
+  - We'll ✅
+  - You'll ✅
+  - You're ✅
+  - You've ✅
+  - We're ✅
+  - They're ✅
+  - Doesn't ✅
+  - Didn't ✅
+  - Don’t ✅
+  - Isn't ✅
+  - Aren't ✅
+  - Can't ✅
 
 - Avoid contractions formed from nouns and verbs.
 
 Example
 
-  - The browser is fast, simple, and secure.✅
-  - The browser's fast, simple, and secure.❌
+  - The browser is fast, simple, and secure. ✅
+  - The browser's fast, simple, and secure. ❌
 
 - Avoid double contractions (contain not just one but two contracted words). ❌
 
 Example
 ❌ | ✅
 -- | --
-mightn't've❌ | might not have✅
-mustn't've❌ | must not have✅
-wouldn't've❌ | would not have✅
-shouldn't've❌  | should not have✅
+mightn't've ❌ | might not have ✅
+mustn't've ❌ | must not have ✅
+wouldn't've ❌ | would not have ✅
+shouldn't've ❌  | should not have ✅
 
 - Avoid unusual contractions.
 
 Example
 
-there’d❌
-It’ll❌
-they’d❌
+  - there’d ❌
+  - It’ll ❌
+  - they’d ❌
 
 - Do not use contractions in technical information.
   - Contractions can cause difficulty for translation and for users whose primary language is not English. For example, it’s can be interpreted as it is or it has. 
   - Contractions can also contribute to an overly informal tone.
   - The contraction what’s in the phrase what’s new is acceptable in content that presents new and changed items between versions of products or information.
-
 
 ### Capitalization
 ### Miscellaneous
