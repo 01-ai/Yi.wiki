@@ -70,7 +70,7 @@ Example
   - The service is queried, and an acknowledgment is sent. ❌
 ### Tense
 - Write in the simple present tense as much as possible if you are covering facts that were, are, and forever shall be true.
-  Example 
+Example 
   - When you open the latch, the panel slides forward. ✅
   - When you open the latch, the panel will slide forward. ❌
 - Use past or future tense only when you cannot use present tense or it does not make sense to use the present tense.
@@ -78,6 +78,21 @@ Example
   - If you select New in the previous window, the current window displays the recommended default values. ✅
   - If you select New in the previous window, the current window will display the recommended default values. ❌
 ### Pronouns
+#### Personal pronouns
+In technical information, follow these general guidelines for personal pronouns:
+- Use the second-person pronoun (you, your, yours, or yourself) as much as possible. The subject of an imperative sentence is understood to be you.
+- Avoid the first-person pronouns I and we, except in these situations:
+  - In the question portion of frequently asked questions (FAQs)
+  - In articles, white papers, or documents that have listed authors and in which the authors describe their own actions or opinions
+- Avoid third-person pronouns that are gender-specific.
+Example
+  - You can now move your cursor in four directions. ✅
+  - We can now move his cursor in four directions.  ❌
+  - The user can now move his cursor in four directions.  ❌
+#### Gender-neutral pronouns
+Many terms and titles, such as customer engineer, programmer, teacher, or administrative assistant, do not apply exclusively to one gender. Therefore, to make your writing inclusive, avoid using gender-specific pronouns. Do not use he, him, himself, or his unless the person you refer to is male, and do not use she, her, herself, or hers unless the person you refer to is female.
+
+For more information, see [Microsoft bias-free writing guidelines](https://docs.microsoft.com/en-us/style-guide/bias-free-communication) and [Google inclusive doc writing guide](https://developers.google.com/style/inclusive-documentation).
 ### Contractions
 ### Capitalization
 ### Miscellaneous
