@@ -73,7 +73,7 @@ Whenever possible, use active voice instead of passive voice.
   - When you open the latch, the panel slides forward. ✅
   - When you open the latch, the panel will slide forward. ❌
 - Use past or future tense only when you cannot use present tense or it does not make sense to use the present tense.
-  Example
+Example
   - If you select New in the previous window, the current window displays the recommended default values. ✅
   - If you select New in the previous window, the current window will display the recommended default values. ❌
 ### Pronouns
