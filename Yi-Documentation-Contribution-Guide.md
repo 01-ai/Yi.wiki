@@ -131,7 +131,7 @@ wouldn't've ❌ | would not have ✅
 shouldn't've ❌  | should not have ✅
 
 - Avoid unusual contractions.
-
+<blockquote>Example: </blockquote>
 Example
 
   - there’d ❌
