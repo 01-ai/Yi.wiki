@@ -113,12 +113,16 @@ Example
   - Can't ✅
 
 - Avoid contractions formed from nouns and verbs.
+
 Example
+
   - The browser is fast, simple, and secure. ✅
   - The browser's fast, simple, and secure. ❌
 
 - Avoid double contractions (contain not just one but two contracted words). ❌
+
 Example
+
 ❌ | ✅
 -- | --
 mightn't've ❌ | might not have ✅
@@ -127,7 +131,9 @@ wouldn't've ❌ | would not have ✅
 shouldn't've ❌  | should not have ✅
 
 - Avoid unusual contractions.
+
 Example
+
   - there’d ❌
   - It’ll ❌
   - they’d ❌
