@@ -309,7 +309,7 @@ Be consistent in the way that you write dates and express them in a way that is 
 To avoid confusion about the meaning of a date, do not use an all-numeric representation in text. In the United States, 12/1/07 means 1 December 2007; in many other countries, it means 12 January 2007.
 
 - Use one or two digits for the day first, then spell out the name of the month, followed by the year using all four digits. Use one space between the day and the month and between the month and the year.
-- Do not use a forward slash (/) or hyphen (-) in dates, nor the abbreviations st, nd, rd, and th.
+- Do not use a forward slash (/) or hyphen (-) in dates, <strong>nor the abbreviations st, nd, rd, and th</strong>.
 - If you want to include the day of the week before a date, use a comma between the day of the week and the date.
 
 Examples (incorrect) ❌ | Examples (correct) ✅
