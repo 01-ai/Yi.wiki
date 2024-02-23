@@ -55,7 +55,7 @@ Avoid abbreviations when the following conditions are true:
 #### Latin abbreviations
 ​​Do not use Latin abbreviations; use their English equivalents instead. Latin abbreviations are sometimes misunderstood.
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-987b40a5-7fff-7048-4e9a-fa5e8ce0a8bd"><div dir="ltr" style="margin-left:-50.25pt;" align="left">
-Latin abbreviation | English equivalent
+Do Not use Latin abbreviation ❌| Use English equivalent ✅
 -- | --
 e.g. | for example
 etc. | Use and so on when you list a clear sequence of elements, such as “1, 2, 3, and so on” or “Monday, Tuesday, Wednesday, and so on.” Otherwise, rewrite the sentence to replace etc. with something more descriptive, such as “and other output.”
