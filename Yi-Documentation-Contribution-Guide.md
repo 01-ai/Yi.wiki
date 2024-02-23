@@ -199,10 +199,69 @@ ID | Id
 </blockquote>
 
 ### Miscellaneous
+#### a/an
+- Use a before a word that begins with a consonant sound.
+<blockquote>Example: 
+
+Use a with | Consonant sound
+-- | --
+.mbtest file | D, as in dot
+one | W, as in won
+ROM | R, as in romp
+unit | Y, as in you
+x4 | B, as in by four
+
+</blockquote>
+
+- Use an before a word that begins with a [vowel sound](https://www.dictionary.com/e/vowels/).
+<blockquote>Example: 
+
+Use an with | Vowel sound
+-- | --
+HTTP | A, as in ache
+LU | E, as in elf
+MVS | E, as in empty
+RPQ | A, as in are
+SOASQL | E, as in estimate
+
+</blockquote>
+
+#### that/which (restrictive clause)
+In American English, "that" is used to start a restrictive clause. "which" is used to start a non-restrictive clause (put a comma before which). When the information is essential to the meaning (a restrictive clause), use "that". 
+<blockquote>Example: 
+
+- Set the “service_url” to the value which is obtained through Step 1. ❌
+- Set the “service_url” to the value that is obtained through Step 1. ✅
+
+</blockquote>
+
 ## Punctuation
 ### Commas
+#### Commas between items in a series
+- Use commas to separate items in a series of three or more. Use a comma before the conjunction that precedes the final item.
+<blockquote>Examples ✅
+
+- A message window describes an error, explains how to correct it, and provides the controls to correct it. 
+- Present the items in a meaningful order, such as alphabetically, numerically, or chronologically
+
+</blockquote>
+
 ### Exclamation points
+<p><strong>Do not punctuate sentences with exclamation points</strong></p> because their tone can be interpreted negatively, for example, as aggressive, condescending, or overly informal.
+
+Convey urgency or emphasis with the appropriate words, not with exclamation points. To call attention to important hints, tips, guidance, restrictions, or advice that might be overlooked, consider using a note that has a meaningful label.
+<blockquote>Examples:
+
+✅ | ❌
+-- | --
+You must complete this step first. | Complete this step first!
+Important: You must change the default settings. | You must change the default settings!
+You completed the first lesson in the tutorial. | You completed the first lesson in the tutorial!
+
+</blockquote>
+
 ### Period
+Use a period (rather than colon) at the end of a sentence.
 ## Formatting and organization
 ## Numbers and measurements
 ## Computer interface
