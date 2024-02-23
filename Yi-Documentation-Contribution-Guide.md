@@ -60,9 +60,16 @@ e.g. | for example
 etc. | Use and so on when you list a clear sequence of elements, such as “1, 2, 3, and so on” or “Monday, Tuesday, Wednesday, and so on.” Otherwise, rewrite the sentence to replace etc. with something more descriptive, such as “and other output.”
 i.e. | that is
 
-</div></b>
-
 ### Active Voice
+Whenever possible, use active voice instead of passive voice.
+- In active voice, the subject of the sentence is the doer of the action. This is especially important when describing an action that should specify who or what is doing the action.
+- In passive voice, it's easy to neglect to indicate who or what is performing a particular action. In this kind of construction, it's often hard for readers to figure out who's supposed to do something (such as the reader, the computer, the server, an end user, or a visitor to a web page).
+
+- Example 
+  - Send a query to the service. The server sends an acknowledgment. ✅
+  - The service is queried, and an acknowledgment is sent. ❌
+
+
 ### Tense
 ### Pronouns
 ### Contractions
