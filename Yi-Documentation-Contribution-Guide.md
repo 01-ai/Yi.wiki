@@ -54,7 +54,6 @@ Avoid abbreviations when the following conditions are true:
 - They might be a registered trademark for a different product or entity.
 #### Latin abbreviations
 ​​Do not use Latin abbreviations; use their English equivalents instead. Latin abbreviations are sometimes misunderstood.
-<meta charset="utf-8"><style="font-weight:normal;" id="docs-internal-guid-987b40a5-7fff-7048-4e9a-fa5e8ce0a8bd"><div dir="ltr" style="margin-left:-50.25pt;" align="left">
 Do Not use Latin abbreviation ❌| Use English equivalent ✅
 -- | --
 e.g. | for example
