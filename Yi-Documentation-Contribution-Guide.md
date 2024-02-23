@@ -385,7 +385,7 @@ Reason: version numbers should be essentially viewed as timeline markers rather 
 - “higher” version is not wrong and it is used in some product manuals, however, it is recommended to use “later” in Pulsar documentation to standardize on one expression for greater consistency in presenting the information to users.❗️
 
 ### R
-#### recommend
+#### Recommend
 Avoid if possible. A phrase such as “We recommend that you take the following action” could create a potential marketing or legal problem
 
 ## Grammar
