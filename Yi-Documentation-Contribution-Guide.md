@@ -60,4 +60,31 @@ For more information about full web addresses, see [How to get "raw" links from 
 ## Miscellaneous
 ## Writing for diverse audiences
 ## Glossaries
+### A
+#### Admonition
+You can use Tip, Note, Caution, and more admonitions.
+- Tip: provides helpful hints for completing a task. Do not use a tip to give essential information.
+- Note: contains additional information to emphasize or supplement important points of the main text. 
+- Caution: indicates deprecated features or provides a warning about procedures that have the potential for data loss.
+
+Usage rules
+- Use admonitions to call attention to information. 
+- Use them sparingly, and never have an alert box immediately follow another alert box.
+- Too many notes can make topics difficult to scan. Instead of adding a note:
+  - Re-write the sentence as part of a paragraph.
+  - Put the information into its own paragraph.
+  - Put the content under a new subheading.
+
+L
+Later
+When referring to a range of version numbers:
+Do not use above / up version ❌
+Reason: version numbers should be essentially viewed as timeline markers rather than quantity markers.
+Use earlier / later version ✅
+“higher” version is not wrong and it is used in some product manuals, however, it is recommended to use “later” in Pulsar documentation to standardize on one expression for greater consistency in presenting the information to users.❗️
+
+R
+recommend
+Avoid if possible. A phrase such as “We recommend that you take the following action” could create a potential marketing or legal problem
+
 Reference: Pulsar Documentation Writing Style Guide
