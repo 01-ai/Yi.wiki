@@ -290,14 +290,14 @@ a 1 GB memory module
 </blockquote>
 
 ### Multiplier prefixes
-- In combination with a prefix, use B (uppercase) to mean bytes, and use b (lowercase) to mean bits.
+- In combination with a prefix, use <strong>B</strong> (uppercase) to mean <strong>bytes</strong>, and use <strong>b</strong> (lowercase) to mean <strong>bits</strong>.
 - Prefixes are never used alone or with units that you spell out.
 
 Examples (incorrect) ❌ | Examples (correct) ✅
 -- | --
 16 K16 K bytes | 16 KB
 
-- Use the abbreviation KB or Kb, not the spelled-out form. If your audience needs to be told the spelled-out form of other abbreviations, include the spelled-out form parenthetically on first use only, and use only the abbreviation in all other occurrences.
+- Use the abbreviation <strong>KB</strong> or <strong>Kb</strong>, not the spelled-out form. If your audience needs to be told the spelled-out form of other abbreviations, include the spelled-out form parenthetically <strong>on first use only</strong>, and use only the abbreviation in all other occurrences.
 
 Examples (incorrect) ❌ | Examples (correct) ✅
 -- | --
@@ -344,10 +344,10 @@ cp <your_source_directory> <your_destination_directory>
 
 ## Writing for diverse audiences
 ### Style
-- Do not use please and thank you in technical information. Technical information requires an authoritative tone. Terms of politeness are superfluous, convey the wrong tone for technical material, and are not regarded the same way in all cultures. In marketing information, terms of politeness might be appropriate. Use the imperative mood in the first sentence of each step.
+- Do not use <strong>please</strong> and <strong>thank you</strong> in technical information. Technical information requires an authoritative tone. Terms of politeness are superfluous, convey the wrong tone for technical material, and are not regarded the same way in all cultures. In marketing information, terms of politeness might be appropriate. Use the imperative mood in the first sentence of each step.
 <blockquote>Example:
-- Click Install program. ✅
-- Please click Install program. ❌
+- Click <strong>Install</strong> program. ✅
+- Please click <strong>Install</strong> program. ❌
 
 </blockquote>
 
