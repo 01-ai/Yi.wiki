@@ -282,10 +282,10 @@ To keep tables accessible and scannable, tables <strong>should not have any empt
 Use a space between a number and the abbreviation of a unit of measurement, regardless of whether the value is used as a noun or as an adjective.
 <blockquote>Example ✅
 
-The unit weighs 48.2 kg (106.3 lb).
-a 12 m (39 ft) cable
-an 8 ft clearance
-a 1 GB memory module
+- The unit weighs 48.2 kg (106.3 lb).
+- a 12 m (39 ft) cable
+- an 8 ft clearance
+- a 1 GB memory module
 
 </blockquote>
 
