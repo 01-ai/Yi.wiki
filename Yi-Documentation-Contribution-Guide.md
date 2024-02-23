@@ -75,16 +75,22 @@ Usage rules
   - Put the information into its own paragraph.
   - Put the content under a new subheading.
 
-L
-Later
+### L
+#### Later
 When referring to a range of version numbers:
-Do not use above / up version ❌
+- Do not use above / up version ❌
 Reason: version numbers should be essentially viewed as timeline markers rather than quantity markers.
-Use earlier / later version ✅
-“higher” version is not wrong and it is used in some product manuals, however, it is recommended to use “later” in Pulsar documentation to standardize on one expression for greater consistency in presenting the information to users.❗️
+- Use earlier / later version ✅
+- “higher” version is not wrong and it is used in some product manuals, however, it is recommended to use “later” in Pulsar documentation to standardize on one expression for greater consistency in presenting the information to users.❗️
 
-R
-recommend
+### R
+#### recommend
 Avoid if possible. A phrase such as “We recommend that you take the following action” could create a potential marketing or legal problem
+
+## Grammar
+[Use prepositions with relative pronouns](https://oneminuteenglish.org/en/in-which-of-which-at-which-to-which/)
+- The name of the topic that the message is published to. ✅
+- The name of the topic to which the message is published.
+
 
 Reference: Pulsar Documentation Writing Style Guide
