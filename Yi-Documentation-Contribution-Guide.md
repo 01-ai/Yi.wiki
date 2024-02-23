@@ -165,6 +165,39 @@ For more information, see [Microsoft bias-free writing guidelines](https://docs.
   - The contraction what’s in the phrase what’s new is acceptable in content that presents new and changed items between versions of products or information.
 
 ### Capitalization
+In general, use a lowercase style in text and use sentence-style capitalization for headings.
+
+#### Capitalization styles
+- Items such as headings, captions, labels, or interface elements generally follow sentence-style capitalization.
+- Sentence-style capitalization: This style is predominantly lowercase; capitalize only the initial letter of the first word in the text and other words that require capitalization, such as proper nouns. 
+
+<blockquote>Examples of sentence-style capitalization ✅
+
+- Business models
+- Creating Boolean expressions
+- Planning network architectures
+- Properties and settings for printing
+- Requirements for Linux and UNIX operating systems
+</blockquote>
+
+#### Capitalization in general text 
+- Capitalize proper nouns correctly. 
+
+Examples of proper nouns include the names of specific people, places, companies, languages, protocols, and products.
+<blockquote>Examples:
+
+✅ | ❌
+-- | --
+Pulsar | pulsar
+BookKeeper | Bookkeeper
+HTTP | http
+API | api
+NAR | nar
+URI | uri
+TTL | ttl
+ID | Id
+</blockquote>
+
 ### Miscellaneous
 ## Punctuation
 ### Commas
