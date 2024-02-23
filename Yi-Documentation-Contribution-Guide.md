@@ -64,13 +64,18 @@ i.e. | that is
 Whenever possible, use active voice instead of passive voice.
 - In active voice, the subject of the sentence is the doer of the action. This is especially important when describing an action that should specify who or what is doing the action.
 - In passive voice, it's easy to neglect to indicate who or what is performing a particular action. In this kind of construction, it's often hard for readers to figure out who's supposed to do something (such as the reader, the computer, the server, an end user, or a visitor to a web page).
-
-- Example 
+  Example 
   - Send a query to the service. The server sends an acknowledgment. ✅
   - The service is queried, and an acknowledgment is sent. ❌
-
-
 ### Tense
+- Write in the simple present tense as much as possible if you are covering facts that were, are, and forever shall be true.
+  Example 
+  - When you open the latch, the panel slides forward. ✅
+  - When you open the latch, the panel will slide forward. ❌
+- Use past or future tense only when you cannot use present tense or it does not make sense to use the present tense.
+  Example
+  - If you select New in the previous window, the current window displays the recommended default values. ✅
+  - If you select New in the previous window, the current window will display the recommended default values. ❌
 ### Pronouns
 ### Contractions
 ### Capitalization
