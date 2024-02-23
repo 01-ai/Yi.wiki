@@ -44,6 +44,25 @@ For more information about full web addresses, see [How to get "raw" links from 
 # Yi Writing Style Guide
 ## Language and grammar
 ### Abbreviations
+#### General guidelines
+Avoid abbreviations when the following conditions are true:
+- Their meanings are unclear.
+- They make the information more difficult to understand.
+- They occur infrequently in the information, for example, only two or three times in a large amount of content.
+- They are derived from Latin.
+- They abbreviate names or entities that are owned by other companies, and the owning company does not use those abbreviations.
+- They might be a registered trademark for a different product or entity.
+#### Latin abbreviations
+​​Do not use Latin abbreviations; use their English equivalents instead. Latin abbreviations are sometimes misunderstood.
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-987b40a5-7fff-7048-4e9a-fa5e8ce0a8bd"><div dir="ltr" style="margin-left:-50.25pt;" align="left">
+Latin abbreviation | English equivalent
+-- | --
+e.g. | for example
+etc. | Use and so on when you list a clear sequence of elements, such as “1, 2, 3, and so on” or “Monday, Tuesday, Wednesday, and so on.” Otherwise, rewrite the sentence to replace etc. with something more descriptive, such as “and other output.”
+i.e. | that is
+
+</div></b>
+
 ### Active Voice
 ### Tense
 ### Pronouns
