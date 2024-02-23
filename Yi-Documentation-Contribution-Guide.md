@@ -98,42 +98,36 @@ For more information, see [Microsoft bias-free writing guidelines](https://docs.
 
 Example
 
-What's✅
-We'll✅
-You'll✅
-You're✅
-You've✅
-We're✅
-They're✅
-Doesn't✅
-Didn't✅
-Don’t✅
-Isn't✅
-Aren't✅
-Can't✅
+  - What's✅
+  - We'll✅
+  - You'll✅
+  - You're✅
+  - You've✅
+  - We're✅
+  - They're✅
+  - Doesn't✅
+  - Didn't✅
+  - Don’t✅
+  - Isn't✅
+  - Aren't✅
+  - Can't✅
 
 - Avoid contractions formed from nouns and verbs.
 
 Example
 
-The browser is fast, simple, and secure.✅
-The browser's fast, simple, and secure.❌
+  - The browser is fast, simple, and secure.✅
+  - The browser's fast, simple, and secure.❌
 
 - Avoid double contractions (contain not just one but two contracted words). ❌
 
 Example
-
-mightn't've❌ 
-might not have✅
-
-mustn't've❌
-must not have✅
-
-wouldn't've❌
-would not have✅
-
-shouldn't've❌ 
-should not have✅
+❌ | ✅
+-- | --
+mightn't've❌ | might not have✅
+mustn't've❌ | must not have✅
+wouldn't've❌ | would not have✅
+shouldn't've❌  | should not have✅
 
 - Avoid unusual contractions.
 
