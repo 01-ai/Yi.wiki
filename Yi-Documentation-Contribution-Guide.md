@@ -274,8 +274,10 @@ Write comment statements according to the following rules:
 2. Do not exceed 80 characters.
 3. Do not place a comment statement between an instruction and its continuation line.
 </blockquote>
+
 ### Tables
 To keep tables accessible and scannable, tables <strong>should not have any empty cells</strong>. If there is no otherwise meaningful value for a cell, consider entering <strong>N/A</strong> (for “not applicable” or “not available) or <strong>None</strong>.
+
 ## Numbers and measurements
 Use a space between a number and the abbreviation of a unit of measurement, regardless of whether the value is used as a noun or as an adjective.
 <blockquote>Example ✅
