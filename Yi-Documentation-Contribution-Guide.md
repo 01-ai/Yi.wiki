@@ -64,19 +64,31 @@ i.e. | that is
 Whenever possible, use active voice instead of passive voice.
 - In active voice, the subject of the sentence is the doer of the action. This is especially important when describing an action that should specify who or what is doing the action.
 - In passive voice, it's easy to neglect to indicate who or what is performing a particular action. In this kind of construction, it's often hard for readers to figure out who's supposed to do something (such as the reader, the computer, the server, an end user, or a visitor to a web page).
+<blockquote>Example: 
 
-Example 
   - Send a query to the service. The server sends an acknowledgment. ✅
   - The service is queried, and an acknowledgment is sent. ❌
+
+</blockquote>
+
 ### Tense
 - Write in the simple present tense as much as possible if you are covering facts that were, are, and forever shall be true.
-Example 
+<blockquote>Example: 
+
   - When you open the latch, the panel slides forward. ✅
   - When you open the latch, the panel will slide forward. ❌
+
+</blockquote>
+
 - Use past or future tense only when you cannot use present tense or it does not make sense to use the present tense.
-Example
+<blockquote>Example: 
+
   - If you select New in the previous window, the current window displays the recommended default values. ✅
   - If you select New in the previous window, the current window will display the recommended default values. ❌
+
+</blockquote>
+
+
 ### Pronouns
 #### Personal pronouns
 In technical information, follow these general guidelines for personal pronouns:
@@ -85,10 +97,15 @@ In technical information, follow these general guidelines for personal pronouns:
   - In the question portion of frequently asked questions (FAQs)
   - In articles, white papers, or documents that have listed authors and in which the authors describe their own actions or opinions
 - Avoid third-person pronouns that are gender-specific.
-Example
+
+<blockquote>Example: 
+
   - You can now move your cursor in four directions. ✅
   - We can now move his cursor in four directions. ❌
   - The user can now move his cursor in four directions. ❌
+
+</blockquote>
+
 #### Gender-neutral pronouns
 <p>Many terms and titles, such as customer engineer, programmer, teacher, or administrative assistant, do not apply exclusively to one gender. Therefore, to make your writing inclusive, avoid using gender-specific pronouns. Do not use <em>he, him, himself, or his</em> unless the person you refer to is male, and do not use <em>she, her, herself, or hers</em> unless the person you refer to is female.</p>
 
@@ -96,7 +113,7 @@ For more information, see [Microsoft bias-free writing guidelines](https://docs.
 ### Contractions
 - Use simple and common contractions to keep sentences from feeling out-of-touch, robotic, or overly formal. ✅
 
-Example
+<blockquote>Example: 
 
   - What's ✅
   - We'll ✅
@@ -111,33 +128,37 @@ Example
   - Isn't ✅
   - Aren't ✅
   - Can't ✅
+</blockquote>  
 
 - Avoid contractions formed from nouns and verbs.
 
-Example
+<blockquote>Example: 
 
   - The browser is fast, simple, and secure. ✅
   - The browser's fast, simple, and secure. ❌
+</blockquote>
 
 - Avoid double contractions (contain not just one but two contracted words). ❌
+<blockquote>Example: 
 
-Example
-
-❌ | ✅
--- | --
-mightn't've ❌ | might not have ✅
-mustn't've ❌ | must not have ✅
-wouldn't've ❌ | would not have ✅
-shouldn't've ❌  | should not have ✅
+  ❌ | ✅
+  -- | --
+  mightn't've ❌ | might not have ✅
+  mustn't've ❌ | must not have ✅
+  wouldn't've ❌ | would not have ✅
+  shouldn't've ❌  | should not have ✅
+</blockquote>
 
 - Avoid unusual contractions.
-<blockquote>Example: </blockquote>
-Example
+
+<blockquote>Example: 
 
   - there’d ❌
   - It’ll ❌
   - they’d ❌
+</blockquote>
 
+### Contractions
 - Do not use contractions in technical information.
   - Contractions can cause difficulty for translation and for users whose primary language is not English. For example, it’s can be interpreted as it is or it has. 
   - Contractions can also contribute to an overly informal tone.
