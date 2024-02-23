@@ -247,9 +247,9 @@ In American English, "that" is used to start a restrictive clause. "which" is us
 </blockquote>
 
 ### Exclamation points
-<p><strong>Do not punctuate sentences with exclamation points</strong></p> because their tone can be interpreted negatively, for example, as aggressive, condescending, or overly informal.
+- <strong>Do not punctuate sentences with exclamation points</strong> because their tone can be interpreted negatively, for example, as aggressive, condescending, or overly informal.
 
-Convey urgency or emphasis with the appropriate words, not with exclamation points. To call attention to important hints, tips, guidance, restrictions, or advice that might be overlooked, consider using a note that has a meaningful label.
+- Convey urgency or emphasis with the appropriate words, not with exclamation points. To call attention to important hints, tips, guidance, restrictions, or advice that might be overlooked, consider using a note that has a meaningful label.
 <blockquote>Examples:
 
 ✅ | ❌
@@ -263,10 +263,101 @@ You completed the first lesson in the tutorial. | You completed the first lesson
 ### Period
 Use a period (rather than colon) at the end of a sentence.
 ## Formatting and organization
+### Lists
+#### Ordered lists
+Use an ordered (numbered) list when the sequence is significant, for example, when writing procedures or ranking items. If the items in a list represent rules or other types of information that you want to refer to, you can refer to them by <strong>number</strong>. For example, in a list of rules, the item numbered 1 is implied to be Rule 1.
+
+<blockquote>Example: 
+
+Write comment statements according to the following rules:
+1. Use an asterisk in the first column.
+2. Do not exceed 80 characters.
+3. Do not place a comment statement between an instruction and its continuation line.
+</blockquote>
+### Tables
+To keep tables accessible and scannable, tables <strong>should not have any empty cells</strong>. If there is no otherwise meaningful value for a cell, consider entering <strong>N/A</strong> (for “not applicable” or “not available) or <strong>None</strong>.
 ## Numbers and measurements
+Use a space between a number and the abbreviation of a unit of measurement, regardless of whether the value is used as a noun or as an adjective.
+<blockquote>Example ✅
+
+The unit weighs 48.2 kg (106.3 lb).
+a 12 m (39 ft) cable
+an 8 ft clearance
+a 1 GB memory module
+
+</blockquote>
+
+### Multiplier prefixes
+- In combination with a prefix, use B (uppercase) to mean bytes, and use b (lowercase) to mean bits.
+- Prefixes are never used alone or with units that you spell out.
+
+Examples (incorrect) ❌ | Examples (correct) ✅
+-- | --
+16 K16 K bytes | 16 KB
+
+- Use the abbreviation KB or Kb, not the spelled-out form. If your audience needs to be told the spelled-out form of other abbreviations, include the spelled-out form parenthetically on first use only, and use only the abbreviation in all other occurrences.
+
+Examples (incorrect) ❌ | Examples (correct) ✅
+-- | --
+64 kilobytes4 gigabitsbytes/s | 64 KB4 Gb (gigabits)24 kbps (kilobits per second)byte per second, or B/shttps://en.wikipedia.org/wiki/Bit_rate
+
+### Dates
+Be consistent in the way that you write dates and express them in a way that is understandable internationally.
+
+To avoid confusion about the meaning of a date, do not use an all-numeric representation in text. In the United States, 12/1/07 means 1 December 2007; in many other countries, it means 12 January 2007.
+
+- Use one or two digits for the day first, then spell out the name of the month, followed by the year using all four digits. Use one space between the day and the month and between the month and the year.
+- Do not use a forward slash (/) or hyphen (-) in dates, nor the abbreviations st, nd, rd, and th.
+- If you want to include the day of the week before a date, use a comma between the day of the week and the date.
+
+Examples (incorrect) ❌ | Examples (correct) ✅
+-- | --
+10/1/121-10-12The 1st of August, 2010August 1st, 2010December 2December 2nd2nd DecemberMonday May 24th | 1 October 20121 August 20102 DecemberMonday, 24 May
+
 ## Computer interface
+### Graphical user interface elements
+#### Location of interface elements
+When you refer to the location of an element in an interface, use the following terms:
+- For nouns, use the terms upper left, upper right, lower left, and lower right. Do not use left hand or right hand.
+- For adjectives, use the hyphenated terms upper-left, upper-right, lower-left, and lower-right. Do not use left-hand or right-hand.
+### Menu instructions and navigation
+- Use bold for menus, menu items, separator symbols, items in the navigation tree, and the greater than symbol. If a menu contains variable menu items, use lowercase bold italic. 
+<blockquote>Example: 
+
+- Click <strong> File > Tools > User preferences > required preference</strong> . ✅
+- Expand <strong> Performance > Advisor types > usertype > Diagnostics</strong> . ✅
+
+</blockquote>
+
 ## Miscellaneous
+### Placeholder text
+
+You might want to provide a command or configuration that uses specific values.
+In these cases, use <strong><</strong> and <strong> ></strong> to call out where a reader must replace text with their own value.
+<blockquote>Example:
+
+cp <your_source_directory> <your_destination_directory>
+
+</blockquote>
+
 ## Writing for diverse audiences
+### Style
+- Do not use please and thank you in technical information. Technical information requires an authoritative tone. Terms of politeness are superfluous, convey the wrong tone for technical material, and are not regarded the same way in all cultures. In marketing information, terms of politeness might be appropriate. Use the imperative mood in the first sentence of each step.
+<blockquote>Example:
+- Click Install program. ✅
+- Please click Install program. ❌
+
+</blockquote>
+
+### Accessibility
+- Don’t convey information with color alone. For example, use both color and underlined text for links, and use pattern and color to differentiate information in charts and graphs. 
+- Don’t hard-code colors. They can become illegible in high-contrast themes.
+- Provide clear descriptions that don’t require pictures, or provide both. Make sure the reader can get the whole story from either the picture or the written description.
+- Spell out words like and, plus, and about. Screen readers can misread text that uses special characters like the plus sign (+) and tilde (~).
+- Don’t force line breaks (also known as hard returns) within sentences and paragraphs. They may not work well in resized windows or with enlarged text.
+- <strong>Use SVG instead of PNG</strong> if available. SVGs stay sharp when you zoom in on the image. For more benefits of using SVG rather than PNG, refer to [here](https://www.adobe.com/creativecloud/file-types/image/comparison/png-vs-svg.html). 
+- Use ALT text (less than 100 characters) to describe an image as concisely as possible. Images alternatives add valuable information for low vision or blind screen reader users.
+
 ## Glossaries
 ### A
 #### Admonition
