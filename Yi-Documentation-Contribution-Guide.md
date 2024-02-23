@@ -184,7 +184,7 @@ In general, use a lowercase style in text and use sentence-style capitalization 
 - Capitalize proper nouns correctly. 
 
 Examples of proper nouns include the names of specific people, places, companies, languages, protocols, and products.
-<blockquote>Examples:
+<blockquote>Example:
 
 ✅ | ❌
 -- | --
@@ -239,7 +239,7 @@ In American English, "that" is used to start a restrictive clause. "which" is us
 ### Commas
 #### Commas between items in a series
 - Use commas to separate items in a series of three or more. Use a comma before the conjunction that precedes the final item.
-<blockquote>Examples ✅
+<blockquote>Example ✅
 
 - A message window describes an error, explains how to correct it, and provides the controls to correct it. 
 - Present the items in a meaningful order, such as alphabetically, numerically, or chronologically
@@ -250,7 +250,7 @@ In American English, "that" is used to start a restrictive clause. "which" is us
 - <strong>Do not punctuate sentences with exclamation points</strong> because their tone can be interpreted negatively, for example, as aggressive, condescending, or overly informal.
 
 - Convey urgency or emphasis with the appropriate words, not with exclamation points. To call attention to important hints, tips, guidance, restrictions, or advice that might be overlooked, consider using a note that has a meaningful label.
-<blockquote>Examples:
+<blockquote>Example:
 
 ✅ | ❌
 -- | --
