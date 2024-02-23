@@ -90,7 +90,7 @@ Example
   - We can now move his cursor in four directions.  ❌
   - The user can now move his cursor in four directions.  ❌
 #### Gender-neutral pronouns
-<p>Many terms and titles, such as customer engineer, programmer, teacher, or administrative assistant, do not apply exclusively to one gender. Therefore, to make your writing inclusive, avoid using gender-specific pronouns. Do not use <em>he, him, himself, or his</em> unless the person you refer to is male, and do not use she, her, herself, or hers unless the person you refer to is female.</p>
+<p>Many terms and titles, such as customer engineer, programmer, teacher, or administrative assistant, do not apply exclusively to one gender. Therefore, to make your writing inclusive, avoid using gender-specific pronouns. Do not use <em>he, him, himself, or his</em> unless the person you refer to is male, and do not use <em>she, her, herself, or hers</em> unless the person you refer to is female.</p>
 
 For more information, see [Microsoft bias-free writing guidelines](https://docs.microsoft.com/en-us/style-guide/bias-free-communication) and [Google inclusive doc writing guide](https://developers.google.com/style/inclusive-documentation).
 ### Contractions
