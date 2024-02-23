@@ -42,3 +42,22 @@ For more information about full web addresses, see [How to get "raw" links from 
 - **Limitation 3:** Removing emojis from document titles may pose limitations by potentially reducing document readability.
 
 # Yi Writing Style Guide
+## Language and grammar
+### Abbreviations
+### Active Voice
+### Tense
+### Pronouns
+### Contractions
+### Capitalization
+### Miscellaneous
+## Punctuation
+### Commas
+### Exclamation points
+### Period
+## Formatting and organization
+## Numbers and measurements
+## Computer interface
+## Miscellaneous
+## Writing for diverse audiences
+## Glossaries
+Reference: Pulsar Documentation Writing Style Guide
